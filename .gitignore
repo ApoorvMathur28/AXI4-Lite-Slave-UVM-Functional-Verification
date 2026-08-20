@@ -1,0 +1,7 @@
+xsim.dir/
+*.wdb
+*.pb
+*.jou
+*.log
+.Xil/
+webtalk*
