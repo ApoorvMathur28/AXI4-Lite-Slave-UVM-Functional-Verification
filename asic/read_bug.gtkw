@@ -1,0 +1,17 @@
+*-15.300000 605000
+[timestart] 540000
+axi_slave_tb.ACLK
+@200
+-Read address
+@28
+axi_slave_tb.ARVALID
+axi_slave_tb.ARREADY
+@22
+axi_slave_tb.ARADDR[7:0]
+@200
+-Read data
+@28
+axi_slave_tb.RVALID
+axi_slave_tb.RREADY
+@22
+axi_slave_tb.RDATA[31:0]
