@@ -121,7 +121,7 @@ module axi4lite_slave #(
             ARREADY <= 1'b0;
             araddr_latched <= '0;
         end else begin
-            if (~ARREADY && ARVALID) begin
+            if (~ARREADY && ARVALID && ~RVALID) begin
                 ARREADY <= 1'b1;
                 araddr_latched <= ARADDR;
             end else begin
